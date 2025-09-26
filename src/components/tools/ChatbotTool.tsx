@@ -435,9 +435,9 @@ export default function ChatbotTool({ onBack }: ChatbotToolProps) {
               <div>
                 <h4 className="font-semibold text-white mb-2">Service Limitations</h4>
                 <ul className="list-disc list-inside space-y-1 ml-4">
-                  <li>Service provided "as is" without warranties</li>
-                  <li>No guarantee of 100% accurate translations or responses</li>
-                      <li>Service may be modified or discontinued with notice</li>
+          <li>Service provided &quot;as is&quot; without warranties</li>
+          <li>No guarantee of 100% accurate translations or responses</li>
+          <li>Service may be modified or discontinued with notice</li>
                   <li>Usage limits may apply to prevent abuse</li>
                   <li>Response generation times may vary</li>
                 </ul>

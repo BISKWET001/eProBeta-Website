@@ -437,7 +437,7 @@ export default function ChatbotTool({ onBack }: ChatbotToolProps) {
                 <ul className="list-disc list-inside space-y-1 ml-4">
                   <li>Service provided "as is" without warranties</li>
                   <li>No guarantee of 100% accurate translations or responses</li>
-                    <li>Service may be modified or discontinued with notice</li>
+                      <li>Service may be modified or discontinued with notice</li>
                   <li>Usage limits may apply to prevent abuse</li>
                   <li>Response generation times may vary</li>
                 </ul>
@@ -447,7 +447,7 @@ export default function ChatbotTool({ onBack }: ChatbotToolProps) {
                 <h4 className="font-semibold text-white mb-2">User Responsibilities</h4>
                 <p className="mb-2">Users must:</p>
                 <ul className="list-disc list-inside space-y-1 ml-4">
-                    <li>Verify AI-generated responses before sending</li>
+                      <li>Verify AI-generated responses before sending</li>
                   <li>Maintain appropriate business communication standards</li>
                   <li>Report bugs or inappropriate responses</li>
                   <li>Keep authentication credentials secure</li>

@@ -412,7 +412,7 @@ export default function ChatbotTool({ onBack }: ChatbotToolProps) {
                   <li>Firebase Authentication</li>
                   <li>Google Cloud Services</li>
                   <li>OpenAI API for message processing</li>
-                  <li>Etsy's public API endpoints</li>
+                  <li>Etsy&#39;s public API endpoints</li>
                 </ul>
               </div>
 
@@ -428,7 +428,7 @@ export default function ChatbotTool({ onBack }: ChatbotToolProps) {
                   <li>Not attempt to reverse engineer or modify the extension</li>
                   <li>Not use the service for spam, harassment, or prohibited content</li>
                   <li>Maintain account security and confidentiality</li>
-                  <li>Comply with Etsy's terms of service</li>
+                  <li>Comply with Etsy&#39;s terms of service</li>
                 </ul>
               </div>
 
